@@ -1,6 +1,6 @@
 const $ = selector => document.querySelector(selector);
 const days = ["Segunda","Terça","Quarta","Quinta","Sexta"];
-const compact = matchMedia("(max-width:680px)");
+const compact = matchMedia("(max-width:900px)");
 function element(tag, label, className) {
   const node = document.createElement(tag);
   if (label) node.textContent = label;
@@ -34,8 +34,10 @@ function photoButton(record){
   return button;
 }
 academia.uniformes.forEach(record=>{const item=card("#modelos",record.nome,record.descricao);if(record.foto)item.prepend(photoButton(record))});
-if(academia.galeria.length)academia.galeria.forEach(record=>$("#fotos").append(photoButton(record)));
-else $("#fotos").append(element("p","Em breve, fotografias de treinos, competições e encontros da equipe."));
+if (academia.galeria.length) {
+  academia.galeria.forEach(record => $("#fotos").append(photoButton(record)));
+  $("#galeria").hidden = false;
+}
 days.forEach((day,index)=>$("#dia").add(new Option(day,index+1)));
 function schedule(){
   const table=element("table"),head=table.createTHead().insertRow(),body=table.createTBody();
@@ -50,10 +52,10 @@ schedule();compact.addEventListener("change",schedule);$("#dia").onchange=schedu
 const plans=[
  ["Mensal · Adultos","189,90","Sem trancamento ou estorno."],
  ["Mensal · Crianças e adolescentes","199,90","Sem trancamento ou estorno."],
- ["Semestral","169,90","6x no cartão. 20 dias de trancamento.","R$ 20,00 a menos por mês que o mensal adulto."],
- ["Anual","150,00","12x no cartão. 20 dias de trancamento.","R$ 39,90 a menos por mês que o mensal adulto."],
+ ["Semestral","169,90","6x no cartão. 20 dias de trancamento.","Economia de R$ 20,00 por mês em relação ao plano mensal para adultos."],
+ ["Anual","150,00","12x no cartão. 20 dias de trancamento.","Economia de R$ 39,90 por mês em relação ao plano mensal para adultos."],
  ["Policiais / Forças Armadas","169,90","Apresentar identidade funcional."],
- ["Diária avulsa","49,90","Aulas durante a semana."]
+ ["Diária","49,90","Aulas durante a semana."]
 ];
 const address="Av. Homero Castelo Branco, 3061, Teresina, PI";
 const route="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(address);
