@@ -71,6 +71,37 @@ const academia = {
   atletas: [], // {nome, graduacao, descricao, foto}
   conquistas: [], // {nome, descricao, foto}
   uniformes: [], // {nome, descricao, foto}
-  galeria: [], // {nome, foto}
+  galeria: [
+    {
+      nome: "Equipe Six Blades",
+      descricao: "Equipe Sixblades, conquistando duas medalhas de ouro e uma medalha de prata no Campeonato Brasil Cup no pódio por equipes, nas categorias com kimono, kids e sem kimono, respectivamente.",
+      foto: "fotos/podiobcjequipes.jpg"
+    },
+    {
+      nome: "Enzo Gabriel",
+      descricao: "Atleta Enzo Gabriel, conquistando quatro medalhas de ouro no Campeonato Norte-Nordeste.",
+      foto: "fotos/enzoo.jpg"
+    },
+    {
+      nome: "Malu Oliveira",
+      descricao: "Atleta Malu Oliveira, conquistando quatro medalhas de ouro no Campeonato Piauiense.",
+      foto: "fotos/maluoliveira.jpg"
+    },
+    {
+      nome: "Yasmim Vitória",
+      descricao: "Atleta e instrutora Yasmim Vitória, conquistando cinco medalhas de ouro e uma medalha de prata no Circuito Norte-Nordeste, garantindo sua vaga no Europeu de 2027.",
+      foto: "fotos/yasmimnne.jpg"
+    },
+    {
+      nome: "Saul Oliveira",
+      descricao: "Sensei Saul Oliveira, conquistando uma medalha de ouro no Campeonato Brasil Cup.",
+      foto: "fotos/sauloliveira.jpg"
+    },
+    {
+      nome: "Tatame da academia",
+      descricao: "Tatame de treinamentos diários, com tecnologia de ponta, sendo um dos únicos do Estado.",
+      foto: "fotos/tatame.jpg"
+    }
+  ],
   aulaExperimental: ""
 };

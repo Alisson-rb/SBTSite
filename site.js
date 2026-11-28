@@ -30,13 +30,21 @@ function photoButton(record){
   const button=element("button","","photo");
   const img=element("img");img.src=record.foto;img.alt=record.nome;img.loading="lazy";
   button.append(img);button.setAttribute("aria-label","Ampliar imagem: "+record.nome);
-  button.onclick=()=>present(element("h3",record.nome),img.cloneNode());
+  button.onclick=()=>{
+    const content=[element("h3",record.nome),img.cloneNode()];
+    if(record.descricao)content.push(element("p",record.descricao));
+    present(...content);
+  };
   return button;
 }
 academia.uniformes.forEach(record=>{const item=card("#modelos",record.nome,record.descricao);if(record.foto)item.prepend(photoButton(record))});
 if (academia.galeria.length) {
-  academia.galeria.forEach(record => $("#fotos").append(photoButton(record)));
+  academia.galeria.forEach(record => {
+    const item = card("#fotos", record.nome, record.descricao);
+    item.prepend(photoButton(record));
+  });
   $("#galeria").hidden = false;
+  $('nav a[href="#galeria"]').hidden = false;
 }
 days.forEach((day,index)=>$("#dia").add(new Option(day,index+1)));
 function schedule(){

@@ -36,3 +36,28 @@
 @media (max-width: 680px) {
   .channels { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
+#fotos .card {
+  padding: 0;
+  min-width: 0;
+}
+#fotos .photo {
+  display: block;
+  width: 100%;
+  background: #262521;
+  cursor: zoom-in;
+}
+#fotos .photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+#fotos h3 {
+  margin: 18px 20px 8px;
+}
+#fotos p {
+  margin: 0 20px 20px;
+}
+#detalhe img {
+  max-height: 60vh;
+  object-fit: contain;
+}
