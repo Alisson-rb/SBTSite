@@ -70,7 +70,6 @@ const academia = {
   professores: [], // {nome, graduacao, descricao, foto}
   atletas: [], // {nome, graduacao, descricao, foto}
   conquistas: [], // {nome, descricao, foto}
-  uniformes: [], // {nome, descricao, foto}
   galeria: [
     {
       nome: "Equipe Six Blades",

@@ -23,8 +23,6 @@
   border-color: currentColor;
 }
 .channels .btn-outline:hover { background: #f8eae4; }
-#uniformes .interesse { margin-top: 12px; }
-#competidores a { text-underline-offset: 4px; }
 
 @media (max-width: 900px) {
   header{height:62px}#menu{display:block;border:1px solid #ccc4b9;background:transparent;padding:6px 10px}nav{display:none;position:absolute;top:62px;left:0;right:0;background:white;padding:20px 6vw;flex-direction:column}nav.open{display:flex}
@@ -60,4 +58,26 @@
 #detalhe img {
   max-height: 60vh;
   object-fit: contain;
+}
+
+@media (min-width: 681px) {
+  .art { inset-inline-start: 0; }
+}
+
+.art::before {
+  background:
+    linear-gradient(90deg, #171715 6%, #171715e6 30%, #17171566 65%, transparent),
+    linear-gradient(#17171555, #17171599);
+}
+
+@media (max-width: 680px) {
+  .art {
+    height: auto;
+    aspect-ratio: 1080 / 565;
+    background-size: cover;
+  }
+  .art::before {
+    display: block;
+    background: linear-gradient(#171715, #17171555 28%, #17171566);
+  }
 }

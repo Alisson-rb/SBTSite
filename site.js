@@ -37,7 +37,6 @@ function photoButton(record){
   };
   return button;
 }
-academia.uniformes.forEach(record=>{const item=card("#modelos",record.nome,record.descricao);if(record.foto)item.prepend(photoButton(record))});
 if (academia.galeria.length) {
   academia.galeria.forEach(record => {
     const item = card("#fotos", record.nome, record.descricao);
@@ -82,7 +81,6 @@ plans.forEach(([name,value,terms,savings],index)=>{
   if(savings){item.classList.add("featured");item.append(element("small",savings))}
   const button=element("button","Tenho interesse ↗","btn");button.onclick=()=>interest(name);item.append(button);
 });
-$(".interesse").onclick=()=>interest("Uniformes Six Blades");
 document.querySelectorAll(".social").forEach(group=>{
   [["WhatsApp",number?"https://wa.me/"+number:""],["Instagram",academia.instagram?"https://www.instagram.com/"+encodeURIComponent(academia.instagram):""]].forEach(([label,url],i)=>{
     if(i)group.append(" · ");
