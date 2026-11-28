@@ -77,14 +77,14 @@ const academia = {
       foto: "fotos/podiobcjequipes.jpg"
     },
     {
-      nome: "Enzo Gabriel",
-      descricao: "Atleta Enzo Gabriel, conquistando quatro medalhas de ouro no Campeonato Norte-Nordeste.",
-      foto: "fotos/enzoo.jpg"
+      nome: "Saul Oliveira",
+      descricao: "Sensei Saul Oliveira, conquistando uma medalha de ouro no Campeonato Brasil Cup.",
+      foto: "fotos/sauloliveira.jpg"
     },
     {
-      nome: "Malu Oliveira",
-      descricao: "Atleta Malu Oliveira, conquistando quatro medalhas de ouro no Campeonato Piauiense.",
-      foto: "fotos/maluoliveira.jpg"
+      nome: "Professor Sérgio",
+      descricao: "Professor Sérgio, conquistando uma medalha de ouro no Campeonato Ajp Tour.",
+      foto: "fotos/sergiosobreira.jpg"
     },
     {
       nome: "Yasmim Vitória",
@@ -92,9 +92,24 @@ const academia = {
       foto: "fotos/yasmimnne.jpg"
     },
     {
-      nome: "Saul Oliveira",
-      descricao: "Sensei Saul Oliveira, conquistando uma medalha de ouro no Campeonato Brasil Cup.",
-      foto: "fotos/sauloliveira.jpg"
+      nome: "Malu Oliveira",
+      descricao: "Atleta Malu Oliveira, conquistando quatro medalhas de ouro no Campeonato Piauiense.",
+      foto: "fotos/maluoliveira.jpg"
+    },
+    {
+      nome: "Enzo Gabriel",
+      descricao: "Atleta Enzo Gabriel, conquistando quatro medalhas de ouro no Campeonato Norte-Nordeste.",
+      foto: "fotos/enzoo.jpg"
+    },
+    {
+      nome: "Visita do campeão mundial Maurício",
+      descricao: "Visita do nosso campeão mundial Maurício, formado e graduado à faixa azul pelo Sensei Saul Oliveira.",
+      foto: "fotos/maauricio.jpg"
+    },
+    {
+      nome: "Árvore genealógica Six Blades",
+      descricao: "A linhagem de mestres da Six Blades Teresina no jiu-jitsu.",
+      foto: "fotos/arvore.webp"
     },
     {
       nome: "Tatame da academia",
