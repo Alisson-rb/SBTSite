@@ -64,6 +64,7 @@ const horarios = [
     "—"
   ]
 ];
+
 const academia = {
   whatsapp: "558694163775", // Número internacional com DDI e DDD.
   instagram: "sixbladesbjjteresina", // Nome de usuário sem @.
@@ -73,7 +74,8 @@ const academia = {
   galeria: [
     {
       nome: "Equipe Six Blades",
-      descricao: "Equipe Sixblades, conquistando duas medalhas de ouro e uma medalha de prata no Campeonato Brasil Cup no pódio por equipes, nas categorias com kimono, kids e sem kimono, respectivamente.",
+      descricao:
+        "Equipe Sixblades, conquistando duas medalhas de ouro e uma medalha de prata no Campeonato Brasil Cup no pódio por equipes, nas categorias com kimono, kids e sem kimono, respectivamente.",
       foto: "fotos/podiobcjequipes.jpg"
     },
     {
@@ -88,7 +90,8 @@ const academia = {
     },
     {
       nome: "Yasmim Vitória",
-      descricao: "Atleta e instrutora Yasmim Vitória, conquistando cinco medalhas de ouro e uma medalha de prata no Circuito Norte-Nordeste, garantindo sua vaga no Europeu de 2027.",
+      descricao:
+        "Atleta e instrutora Yasmim Vitória, conquistando cinco medalhas de ouro e uma medalha de prata no Circuito Norte-Nordeste, garantindo sua vaga no Europeu de 2027.",
       foto: "fotos/yasmimnne.jpg"
     },
     {
@@ -103,7 +106,8 @@ const academia = {
     },
     {
       nome: "Visita do campeão mundial Maurício",
-      descricao: "Visita do nosso campeão mundial Maurício, formado e graduado à faixa azul pelo Sensei Saul Oliveira.",
+      descricao:
+        "Visita do nosso campeão mundial Maurício, formado e graduado à faixa azul pelo Sensei Saul Oliveira.",
       foto: "fotos/maauricio.jpg"
     },
     {
