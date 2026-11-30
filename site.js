@@ -32,8 +32,10 @@ types.forEach(([name, desc]) => card("#modalidades", name, desc));
 
 const dialog = $("dialog");
 
-function present(...nodes) {
-  $("#detalhe").replaceChildren(...nodes);
+function present(title, ...nodes) {
+  const heading = element("h3", title);
+  heading.id = "detalhe-titulo";
+  $("#detalhe").replaceChildren(heading, ...nodes);
   dialog.showModal();
 }
 $(".close").onclick = () => dialog.close();
@@ -47,9 +49,9 @@ function photoButton(record) {
   button.append(img);
   button.setAttribute("aria-label", "Ampliar imagem: " + record.nome);
   button.onclick = () => {
-    const content = [element("h3", record.nome), img.cloneNode()];
+    const content = [img.cloneNode()];
     if (record.descricao) content.push(element("p", record.descricao));
-    present(...content);
+    present(record.nome, ...content);
   };
   return button;
 }
@@ -114,10 +116,17 @@ const route = "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIC
 $(".rota").href = route;
 $("iframe").src = "https://maps.google.com/maps?q=" + encodeURIComponent(address) + "&output=embed";
 const number = academia.whatsapp.replace(/\D/g, "");
+const whatsapp = number ? "https://wa.me/" + number : "";
+
+if (whatsapp) {
+  const message = "Olá! Gostaria de saber mais sobre as mensalidades.";
+  $("#whatsapp-mensalidades").href = whatsapp + "?text=" + encodeURIComponent(message);
+}
 
 function interest(subject) {
-  if (number) {
-    window.location.assign("https://wa.me/" + number + "?text=" + encodeURIComponent("Olá! Tenho interesse em " + subject + "."));
+  if (whatsapp) {
+    const message = "Olá! Tenho interesse em " + subject + ".";
+    window.location.assign(whatsapp + "?text=" + encodeURIComponent(message));
     return;
   }
   const link = element("a", "Como chegar ↗", "btn");
@@ -125,7 +134,7 @@ function interest(subject) {
   link.target = "_blank";
   link.rel = "noopener";
   present(
-    element("h3", subject),
+    subject,
     element("p", "Para consultar a equipe, visite a Academia Ricardo Paraguassu, na " + address + "."),
     link
   );
@@ -151,7 +160,7 @@ plans.forEach(([name, value, terms, savings], index) => {
 
 document.querySelectorAll(".social").forEach(group => {
   [
-    ["WhatsApp", number ? "https://wa.me/" + number : ""],
+    ["WhatsApp", whatsapp],
     ["Instagram", academia.instagram ? "https://www.instagram.com/" + encodeURIComponent(academia.instagram) : ""]
   ].forEach(([label, url], i) => {
     if (i) group.append(" · ");
