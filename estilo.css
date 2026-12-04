@@ -35,8 +35,8 @@ header {
   align-items: center;
   gap: 8px;
   text-decoration: none;
-  font: bold 21px/1 Arial;
-  letter-spacing: .04em;
+  font: 750 21px/1 Montserrat, "Segoe UI", sans-serif;
+  letter-spacing: .025em;
 }
 
 .brand img {
@@ -46,8 +46,8 @@ header {
 .brand small {
   display: block;
   margin-top: 6px;
-  font: 700 9px/1 Arial;
-  letter-spacing: .23em;
+  font: 650 9px/1 Montserrat, "Segoe UI", sans-serif;
+  letter-spacing: .2em;
 }
 
 a {
@@ -60,8 +60,44 @@ nav {
 }
 
 nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   text-decoration: none;
   font-weight: 650;
+}
+
+.nav-icon {
+  width: 18px;
+  color: #a42e1b;
+  font-size: 17px;
+  line-height: 1;
+  text-align: center;
+}
+
+.nav-gi {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #a42e1b;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.nav-camera {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #a42e1b;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.nav-mark {
+  width: 20px;
+  height: 20px;
 }
 
 nav a:hover, .under:hover {
@@ -205,6 +241,15 @@ h3 {
   display: grid;
   grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 14px;
+}
+
+.values .card {
+  min-height: 170px;
+  border-top-color: #171715;
+}
+
+.values h3 {
+  color: #a42e1b;
 }
 
 .card {

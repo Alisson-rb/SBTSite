@@ -13,6 +13,10 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..800&amp;display=swap"
     >
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500..800&amp;display=swap"
+    >
     <link rel="stylesheet" href="estilo.css">
     <script defer src="dados.js"></script>
     <script defer src="site.js"></script>
@@ -23,12 +27,13 @@
       <a class="brand" href="#inicio"><img src="marca.svg" alt=""><span>SIXBLADES<small>JIU-JITSU · TERESINA</small></span></a>
       <button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
       <nav id="nav">
-        <a href="#sobre">A equipe</a>
-        <a href="#galeria" hidden>Galeria e conquistas</a>
-        <a href="#turmas">Turmas</a>
-        <a href="#horarios">Horários</a>
-        <a href="#planos">Planos</a>
-        <a href="#contato">Contato ↗</a>
+        <a href="#sobre"><svg class="nav-gi" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 4 3 4-3 5 3-3 6-2-2v11H8V10l-2 2-3-6 5-3Z"/><path d="m8 3 4 9 4-9M8 15h8"/></svg>A equipe</a>
+        <a href="#seis-blades"><img class="nav-mark" src="marca.svg" alt="">Seis Blades</a>
+        <a href="#galeria" hidden><svg class="nav-camera" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l1.5-2h7L17 8h4v11H3V8Z"/><circle cx="12" cy="13.5" r="3.5"/><circle cx="18" cy="10" r=".8"/></svg>Galeria e conquistas</a>
+        <a href="#turmas"><span class="nav-icon" aria-hidden="true">◉</span>Turmas</a>
+        <a href="#horarios"><span class="nav-icon" aria-hidden="true">◷</span>Horários</a>
+        <a href="#planos"><span class="nav-icon" aria-hidden="true">◇</span>Planos</a>
+        <a href="#contato"><span class="nav-icon" aria-hidden="true">✉</span>Contato ↗</a>
       </nav>
     </header>
     <main id="principal">
@@ -75,6 +80,41 @@
               Além das aulas com kimono, há No-Gi às terças e quintas e turma feminina às sextas. O
               treino avançado para competições é às 12h30, às segundas e quartas.
             </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="seis-blades" class="pale" aria-labelledby="seis-blades-titulo">
+        <p class="kicker">NOSSA ESSÊNCIA</p>
+        <h2 id="seis-blades-titulo">As seis blades</h2>
+        <p class="lead">
+          As seis blades representam os princípios que orientam nossa equipe dentro e fora do tatame.
+          São valores que ajudam cada aluno a evoluir como praticante e como pessoa.
+        </p>
+        <div class="grid values">
+          <article class="card">
+            <h3>Família</h3>
+            <p>Treinamos juntos, acolhemos quem chega e crescemos com o apoio da equipe.</p>
+          </article>
+          <article class="card">
+            <h3>Honra</h3>
+            <p>Agimos com integridade, reconhecemos nossos compromissos e damos valor à nossa palavra.</p>
+          </article>
+          <article class="card">
+            <h3>Respeito</h3>
+            <p>Cuidamos dos parceiros, professores e adversários, dentro e fora do tatame.</p>
+          </article>
+          <article class="card">
+            <h3>Atitude</h3>
+            <p>Encaramos desafios com iniciativa, coragem e disposição para aprender.</p>
+          </article>
+          <article class="card">
+            <h3>Lealdade</h3>
+            <p>Valorizamos a confiança, a parceria e o compromisso com a equipe.</p>
+          </article>
+          <article class="card">
+            <h3>Disciplina</h3>
+            <p>Mantemos constância nos treinos e dedicação ao nosso processo de evolução.</p>
           </article>
         </div>
       </section>
@@ -126,7 +166,6 @@
             <h3>Academia Ricardo Paraguassu</h3>
             <p>Av. Homero Castelo Branco, 3061<br>Teresina, Piauí</p>
             <a class="btn rota" target="_blank" rel="noopener">Abrir rota no Google Maps ↗</a>
-            <p class="social"></p>
             <p id="experimental"></p>
           </div>
           <iframe loading="lazy" title="Mapa da academia em Teresina"></iframe>
