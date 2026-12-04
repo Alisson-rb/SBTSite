@@ -1,4 +1,4 @@
-* {
+﻿* {
   box-sizing: border-box;
 }
 
@@ -95,7 +95,7 @@ section {
 .art {
   position: absolute;
   inset: 0 0 0 42%;
-  background: url(hero.svg) center/cover no-repeat;
+  background: url(fotos/equipe.jpg) center/cover no-repeat;
   z-index: -1;
 }
 
